@@ -80,7 +80,6 @@ Everything profiled for USPTO is published on APIs.io rather than in this reposi
 - [USPTO Citations API](https://apis.io/apis/uspto-gov/uspto-gov-citations-api/) — The Citations API from USPTO — 2 operation(s) for citations.
 - [USPTO Datasets API](https://apis.io/apis/uspto-gov/uspto-gov-datasets-api/) — The Datasets API from USPTO — 3 operation(s) for datasets.
 - [USPTO Decisions API](https://apis.io/apis/uspto-gov/uspto-gov-decisions-api/) — PTAB decisions
-- [USPTO Documents API](https://apis.io/apis/uspto-gov/uspto-gov-documents-api/) — Retrieve patent application documents
 - [USPTO Enriched Citations API](https://apis.io/apis/uspto-gov/uspto-gov-enriched-citations-api/) — The Enriched Citations API from USPTO — 2 operation(s) for enriched citations.
 - [USPTO Office Actions API](https://apis.io/apis/uspto-gov/uspto-gov-office-actions-api/) — The Office Actions API from USPTO — 2 operation(s) for office actions.
 - [USPTO Patentsview API](https://apis.io/apis/uspto-gov/uspto-gov-patentsview-api/) — The Patentsview API from USPTO — 5 operation(s) for patentsview.
@@ -89,6 +88,7 @@ Everything profiled for USPTO is published on APIs.io rather than in this reposi
 - [USPTO Search API](https://apis.io/apis/uspto-gov/uspto-gov-search-api/) — Search patent applications
 - [USPTO Status API](https://apis.io/apis/uspto-gov/uspto-gov-status-api/) — Trademark case status
 - [USPTO Patent Assignment Search API](https://apis.io/apis/uspto-gov/assignment-search-api/) — The USPTO Patent Assignment Search API retrieves patent assignment information including ownership transfers, recorded assignments, and assignment history…
+- [USPTO Documents API](https://apis.io/apis/uspto-gov/uspto-gov-documents-api/) — Retrieve patent application documents
 
 ### Published properties
 
@@ -98,7 +98,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Uspto Gov Agentic Access](https://apis.io/agentic-access/uspto-gov/uspto-gov-agentic-access/)
+- [USPTO Agentic Access](https://apis.io/agentic-access/uspto-gov/uspto-gov-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -144,24 +144,25 @@ Postman and Open Collection request collections.
 - [USPTO Patent Trial and Appeal Board (PTAB) API](https://apis.io/collections/uspto-gov/open-uspto-ptab/)
 - [USPTO Trademark Status and Document Retrieval (TSDR) API](https://apis.io/collections/uspto-gov/open-uspto-tsdr/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [USPTO — jsonschema rules](https://apis.io/rules/uspto-gov/uspto-gov-jsonschema-spectral-rules/)
+- [USPTO API Rules](https://apis.io/rules/uspto-gov/uspto-gov-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Uspto Gov Authentication](https://apis.io/security/uspto-gov/uspto-gov-authentication/)
-- [Uspto Gov Domain Security](https://apis.io/security/uspto-gov/uspto-gov-domain-security/)
+- [USPTO Authentication](https://apis.io/security/uspto-gov/uspto-gov-authentication/)
+- [USPTO Domain Security](https://apis.io/security/uspto-gov/uspto-gov-domain-security/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Uspto Gov Rate Limits](https://apis.io/rate-limits/uspto-gov/uspto-gov-rate-limits/)
+- [USPTO Rate Limits](https://apis.io/rate-limits/uspto-gov/uspto-gov-rate-limits/)
 
 ## Where to find this API
 
@@ -169,31 +170,35 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.uspto.gov/)
 - [Documentation](https://developer.uspto.gov/api-catalog)
+- [Getting started](https://www.uspto.gov/learning-and-resources/getting-started)
 - [Blog](https://www.uspto.gov/rss.xml)
+- [Security](https://www.uspto.gov/about-us/security/vulnerability-disclosure-policy)
+- [Terms of service](https://www.uspto.gov/terms-use-uspto-websites)
+- [Privacy policy](https://www.uspto.gov/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 30.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 57.7 |
+| Contract quality | 62.8 |
 | Contract governance | 23.5 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 26.2 |
 | Access clarity | 0.0 |
 
-**Agent readiness 19.8** — agent-aware
+**Agent readiness 25.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | na |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
+| Idempotency | na |
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
@@ -202,13 +207,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Government & Public Sector
+**Regulatory alignment 10.8** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/uspto-gov/](https://apis.io/providers/uspto-gov/).
 
