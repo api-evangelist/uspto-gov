@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-The United States Patent and Trademark Office publishes open data APIs for patents and trademarks, covering applications, assignments, citations, appeals and PTAB decisions, trademark status and document retrieval (TSDR), and bulk datasets.
+The United States Patent and Trademark Office (USPTO) provides a comprehensive suite of open data APIs that enable developers, researchers, and the public to access a wide range of patent and trademark information. These APIs cover patent applications, assignments, citation data, PTAB appeal and interference decisions, trademark status, and document retrieval through the TSDR system. Additionally, bulk datasets are available for large‑scale analysis, supporting innovation, legal research, and transparency in intellectual property matters across the United States.
 
 **Areas:** Patents · Trademarks · Intellectual Property · Government · Federal · Open Data · PTAB · TSDR
 
@@ -100,10 +100,12 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [USPTO Agentic Access](https://apis.io/agentic-access/uspto-gov/uspto-gov-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (4)
 
 The data models the API reads and writes.
 
+- [Document](https://apis.io/schemas/uspto-gov/uspto-gov-document/)
+- [DocumentSearchResponse](https://apis.io/schemas/uspto-gov/uspto-gov-document-search-response/)
 - [USPTO Patent Application](https://apis.io/schemas/uspto-gov/uspto-patent-application/)
 - [USPTO Trademark Case](https://apis.io/schemas/uspto-gov/uspto-trademark-case/)
 
@@ -171,6 +173,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.uspto.gov/)
 - [Documentation](https://developer.uspto.gov/api-catalog)
 - [Getting started](https://www.uspto.gov/learning-and-resources/getting-started)
+- [Sign up](https://account.uspto.gov/profile/create-account)
 - [Blog](https://www.uspto.gov/rss.xml)
 - [Security](https://www.uspto.gov/about-us/security/vulnerability-disclosure-policy)
 - [Terms of service](https://www.uspto.gov/terms-use-uspto-websites)
